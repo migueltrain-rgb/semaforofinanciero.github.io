@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Semáforo Financiero Personal</title>
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- =======================================================
+         PANTALLA DE PRESENTACIÓN
+    ======================================================== -->
+
+    <section id="pantallaInicio" class="pantalla">
+
+        <div class="contenedor">
+
+            <h1>Semáforo Financiero</h1>
+
+            <img
+                src="sn.png"
+                alt="Semáforo"
+                class="imagenSemaforo">
+
+            <p class="descripcion">
+                Descubre el estado de tus finanzas personales respondiendo
+                unas sencillas preguntas.
+            </p>
+
+            <button id="btnIniciar" class="botonPrincipal">
+                Iniciar Evaluación
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =======================================================
+            MODAL DE PREGUNTAS
+    ======================================================== -->
+
+    <div id="modalPregunta" class="modal">
+
+        <div class="modalContenido">
+
+            <div class="barraSuperior">
+
+                <h2 id="numeroPregunta">
+                    Pregunta 1 de 3
+                </h2>
+
+            </div>
+
+            <div class="barraProgreso">
+
+                <div id="progreso"></div>
+
+            </div>
+
+            <h3 id="textoPregunta">
+
+                Aquí aparecerá la pregunta
+
+            </h3>
+
+            <div id="contenedorRespuestas">
+
+                <!-- JavaScript agregará aquí los botones -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =======================================================
+            PANTALLA DE RESULTADOS
+    ======================================================== -->
+
+    <section
+        id="pantallaResultado"
+        class="pantalla oculto">
+
+        <div class="contenedor">
+
+            <h1>
+                Resultado de tu Evaluación
+            </h1>
+
+            <img
+                id="imagenResultado"
+                src=""
+                alt="Resultado"
+                class="imagenSemaforo">
+
+            <h2 id="estadoResultado">
+
+            </h2>
+
+            <h3 id="puntajeFinal">
+
+            </h3>
+
+            <div id="mensajeFinal">
+
+            </div>
+
+            <hr>
+
+            <h2>
+                Resumen de tus respuestas
+            </h2>
+
+            <div id="resumenRespuestas">
+
+            </div>
+
+            <button
+                id="btnReiniciar"
+                class="botonPrincipal">
+
+                Realizar nuevamente
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =======================================================
+            JAVASCRIPT
+    ======================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
